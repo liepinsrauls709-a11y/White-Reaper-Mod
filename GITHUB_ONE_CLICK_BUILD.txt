@@ -1,0 +1,26 @@
+WHITE REAPER — GITHUB ONE-CLICK BUILD
+
+1. Go to github.com and make a new EMPTY repository.
+2. Open the repo, choose "uploading an existing file".
+3. Drag ALL files/folders from this ZIP into GitHub and commit them.
+   IMPORTANT: include the hidden .github folder.
+4. Open the "Actions" tab.
+5. Click "Build White Reaper Mod".
+6. Click "Run workflow" -> green "Run workflow".
+7. Wait for the build.
+8. Open the finished workflow run.
+9. Under "Artifacts", download "WHITE-REAPER-1.21.11".
+10. Unzip that download and put the .jar into:
+    %appdata%\.minecraft\mods
+
+Also install:
+- Fabric Loader for Minecraft 1.21.11
+- Fabric API for Minecraft 1.21.11
+- Sodium is compatible.
+
+You do NOT need EMF or ETF for this custom-mod version.
+
+IF THE BUILD IS RED:
+Open the failed build, click "Build mod", and send ChatGPT a screenshot
+of the FIRST red compiler error. The project can then be corrected to the
+exact 1.21.11 Fabric API signatures.

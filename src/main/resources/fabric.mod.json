@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "white_reaper",
+  "version": "${version}",
+  "name": "White Reaper",
+  "description": "Client-side White Reaper armor and weapon visuals for Minecraft 1.21.11.",
+  "authors": [
+    "OpenAI"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.whitereaper.client.WhiteReaperClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
